@@ -1,0 +1,12 @@
+ Git Notes
+1. Basics
+git init
+git add file
+git add .
+git commit -m message
+git log (View history)
+
+2. Git staging - Files added 
+
+3. Branching 
+branch is an independent line of development
